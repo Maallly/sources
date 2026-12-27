@@ -71,6 +71,22 @@
           "downloadURL": "https://github.com/Maallly/brsh/releases/download/v1.0.1/brsh-v1.0.1.ipa"
         }
       ]
+    },
+    {
+      "name": "GestaltEdit",
+      "bundleIdentifier": "me.ssus.gestaltedit1",
+      "developerName": "frs0n",
+      "iconURL": "https://raw.githubusercontent.com/frs0n/GestaltEdit/refs/heads/main/docs/icon.png",
+      "localizedDescription": "",
+      "versions": [
+        {
+          "version": "3.0.4",
+          "date": "2026-12-24T14:35:12Z",
+          "size": 6031105,
+          "buildVersion": "18",
+          "downloadURL": "https://github.com/frs0n/GestaltEdit/releases/download/v3.0.4/GestaltEdit-v3.0.4-adhoc.ipa"
+        }
+      ]
     }
   ]
 }
