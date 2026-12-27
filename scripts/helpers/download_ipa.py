@@ -1,13 +1,14 @@
 import os
+import fnmatch
 import requests
 
 
-def download_ipa_from_assets(assets, destination_dir, app_name=None):
+def download_ipa_from_assets(assets, destination_dir, app_name=None, pattern="*.ipa"):
     label = f" for {app_name}" if app_name else ""
-    ipa_assets = [a for a in assets if a["name"].endswith(".ipa")]
+    ipa_assets = [a for a in assets if fnmatch.fnmatch(a["name"], pattern)]
 
     if not ipa_assets:
-        print(f"No .ipa assets found in latest release{label}.")
+        print(f"No assets matching {pattern} found in latest release{label}.")
         return []
 
     os.makedirs(destination_dir, exist_ok=True)
