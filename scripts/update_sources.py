@@ -47,9 +47,16 @@ for source in UPDATE_SOURCES:
         continue
 
     assets = releases[0].get("assets", [])
+    
+    downloadedBundleName = source.get("downloadedBundleName", "*.ipa")
 
-    downloaded = download_ipa_from_assets(assets, IPA_DIR, app_name=source["app"])
-
+    downloaded = download_ipa_from_assets(
+        assets,
+        IPA_DIR,
+        app_name=source["app"],
+        pattern=downloadedBundleName,
+    )
+    
     for ipa_path in downloaded:
         plist = get_plist_from_ipa(ipa_path)
         if plist is None:
