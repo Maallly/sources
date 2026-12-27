@@ -25,6 +25,15 @@
         "githubRepo" : "Roblox-DeployHistory-Updates/ios-runner"
     },
     {
+        "app": "GestaltEdit",
+        "bundleIdentifier": "me.ssus.gestaltedit",
+        "developerName": "frs0n",
+        "iconURL": "https://raw.githubusercontent.com/frs0n/GestaltEdit/refs/heads/main/docs/icon.png",
+        "localizedDescription": "",
+        "githubRepo" : "frs0n/GestaltEdit",
+        "downloadedBundleName" : "GestaltEdit-*-adhoc.ipa"
+    },
+    {
         "app" : "brsh",
         "bundleIdentifier" : "com.mally.brsh",
         "developerName" : "Mally",
